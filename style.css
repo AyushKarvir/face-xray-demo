@@ -1,0 +1,39 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#111;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+.face-container{
+    position:relative;
+    width:500px;
+    height:500px;
+}
+
+.face,
+.skull{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:contain;
+}
+
+.face{
+    z-index:2;
+}
+
+.skull{
+    z-index:1;
+
+    /* Hidden initially */
+    clip-path:circle(0px at 50% 50%);
+}
